@@ -2,6 +2,8 @@ import streamlit as st
 import requests
 import fitz  # PyMuPDF for PDF parsing
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="📄 Resume & Job Matcher", layout="centered")
 
 st.title("📄 Resume & Job Matcher")
